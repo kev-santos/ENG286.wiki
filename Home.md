@@ -1,4 +1,4 @@
-Click the link below to access the file for that week/tutorial time.
+Click a link below to access the notes for that week/tutorial time.
 
 # Week 1
 
