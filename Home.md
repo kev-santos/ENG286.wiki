@@ -8,6 +8,6 @@ Click a link below to access the notes for that week/tutorial time.
 
 # Week 2
 
-[Week 2 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Week%201%20TUT%20(11-12).ipynb)
+[Week 2 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Tut%202%20(11-12).ipynb)
 
 [Week 2 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Tut%202%20(12-1).ipynb)
