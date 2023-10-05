@@ -18,3 +18,11 @@ Click a link below to access the notes for that week/tutorial time.
 
 [Week 3 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Tut%203%20(12-1).ipynb)
 
+# Week 4
+
+[Week 4 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Tut%204%20(11-12).ipynb)
+
+[Week 4 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Tut%204%20(12-1).ipynb)
+
+(You can download the poem file [here.](https://github.com/kev-santos/ENG286/blob/main/song_of_myself.txt))
+
