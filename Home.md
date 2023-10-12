@@ -3,7 +3,7 @@ Click a link below to access the notes for that week/tutorial time.
 After clicking a link, to download the notebook, click the circled icon:
 ![](https://github.com/kev-santos/ENG286/blob/main/download_github_files.png)
 
-To upload the notebook to Jupyter and play around with it, navigate to jupyterhub and click the "upload" button, then choose the notebook file.
+To upload the notebook to Jupyter and play around with it, navigate to Jupyterhub and click the "upload" button, then choose the notebook file.
 ![](https://github.com/kev-santos/ENG286/blob/main/uploading_to_jupyter.png)
 
 # Week of Sept. 11
@@ -35,6 +35,8 @@ To upload the notebook to Jupyter and play around with it, navigate to jupyterhu
 # Week of Oct. 9
 
 [Midterm review](https://github.com/kev-santos/ENG286/blob/main/Midterm%20Review.ipynb)
+
+(You can download the poem file [here.](https://github.com/kev-santos/ENG286/blob/main/song_of_myself.txt). You may need to upload the poem file to Jupyterhub if you want to test the last example.)
 
 
 
