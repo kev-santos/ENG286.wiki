@@ -1,28 +1,42 @@
 Click a link below to access the notes for that week/tutorial time.
 
-# Week 1
+After clicking a link, to download the notebook, click the circled icon:
+![](https://github.com/kev-santos/ENG286/blob/main/download_github_files.png)
+
+To upload the notebook to Jupyter and play around with it, navigate to jupyterhub and click the "upload" button, then choose the notebook file.
+![](https://github.com/kev-santos/ENG286/blob/main/uploading_to_jupyter.png)
+
+# Week of Sept. 11
 
 [Week 1 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Week%201%20TUT%20(11-12).ipynb)
 
 [Week 1 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Week%201%20TUT%20(12-1).ipynb)
 
-# Week 2
+# Week of Sept. 18
 
 [Week 2 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Tut%202%20(11-12).ipynb)
 
 [Week 2 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Tut%202%20(12-1).ipynb)
 
-# Week 3
+# Week of Sept. 25
 
 [Week 3 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Tut%203%20(11-12).ipynb)
 
 [Week 3 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Tut%203%20(12-1).ipynb)
 
-# Week 4
+# Week of Oct. 2
 
 [Week 4 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Tut%204%20(11-12).ipynb)
 
 [Week 4 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Tut%204%20(12-1).ipynb)
 
 (You can download the poem file [here.](https://github.com/kev-santos/ENG286/blob/main/song_of_myself.txt))
+
+# Week of Oct. 9
+
+[Midterm review](https://github.com/kev-santos/ENG286/blob/main/Midterm%20Review.ipynb)
+
+
+
+
 
