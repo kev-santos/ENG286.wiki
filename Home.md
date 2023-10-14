@@ -36,7 +36,7 @@ To upload the notebook to Jupyter and play around with it, navigate to Jupyterhu
 
 [Midterm review](https://github.com/kev-santos/ENG286/blob/main/Midterm%20Review.ipynb)
 
-(You can download the poem file [here.](https://github.com/kev-santos/ENG286/blob/main/song_of_myself.txt) You may need to upload the poem file to Jupyterhub if you want to test the last example.)
+(You can download the poem file [here.](https://github.com/kev-santos/ENG286/blob/main/song_of_myself.txt) You can upload the poem file to Jupyterhub if you want to test the last example.)
 
 
 
