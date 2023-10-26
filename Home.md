@@ -39,7 +39,9 @@ To upload the notebook to Jupyter and play around with it, navigate to Jupyterhu
 (You can download the poem file [here.](https://github.com/kev-santos/ENG286/blob/main/song_of_myself.txt) You can upload the poem file to Jupyterhub if you want to test the last example.)
 
 # Week of Oct. 23
+[Week 7 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Tut%207%20(11-12).ipynb)
 
+[Week 7 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Tut%207%20(12-1).ipynb)
 
 
 
