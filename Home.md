@@ -48,5 +48,10 @@ To upload the notebook to Jupyter and play around with it, navigate to Jupyterhu
 
 [Week 8 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Tut%208%20(12-1).ipynb)
 
+# Week of Nov. 13
+[Week 9 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Tut%209%20(11-12).ipynb)
+
+[Week 9 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Tut%209%20(12-1).ipynb)
+
 
 
